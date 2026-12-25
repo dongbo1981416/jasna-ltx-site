@@ -1,1 +1,7 @@
 node_modules
+node_modules
+_headers
+_routes.json
+functions
+scripts
+.github
